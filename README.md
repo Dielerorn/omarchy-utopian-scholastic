@@ -54,12 +54,14 @@ to start in light mode, or `--no-apply` to skip switching). Existing configs are
 backed up to `~/.local/state/omarchy-utopian-scholastic/`. Nothing under
 `/usr/share/omarchy` is ever modified.
 
-Switch variants and cycle through all 60 wallpapers anytime:
+Switch variants, cycle through all 60 wallpapers, or preview the sound theme anytime:
 
 ```bash
 omarchy theme set "Utopian Scholastic"
 omarchy theme set "Utopian Scholastic Dark"
 omarchy theme bg next
+omarchy-sounds set utopian-scholastic
+omarchy-sounds preview startup
 ```
 
 ### Uninstall
@@ -98,6 +100,14 @@ exceeds 15.9:1 in both light and dark editions.
   - `hyprland.lua` — 4-stop Cobalt → Turquoise → Emerald → Brass active border, 6px editorial rounding, soft shadows, and `Cinzel` serif chapter groupbars.
   - `kitty.conf` — Archival cartographic compass graticule sheet (light) and midnight planetarium celestial coordinate chart (dark), both calibrated for >15:1 text legibility, paired with dark Eyewitness tab bar chrome.
   - `btop.theme`, `obsidian.css`, `chromium.theme`, `gtk-3.0.css`, `gtk-4.0.css`.
+- **`sounds/utopian-scholastic/` & `tools/forge-sounds.py`** — Complete 19-event
+  system sound theme (48 kHz stereo Ogg Vorbis, synthesized from scratch in
+  pure NumPy) for [`dielerorn.system-sounds`](https://github.com/Dielerorn/omarchy-system-sounds),
+  installed both standalone (`~/.config/omarchy/sounds/utopian-scholastic/`)
+  and bundled inside both desktop themes' `sounds/` folders. Built in D Lydian
+  from physical-model concert harp, rosewood marimba, aluminum vibraphone,
+  crystalline D-50 celesta bells, breathy pan-flute, Lydian atrium pads,
+  archival parchment page turns, and a vintage 35mm camera shutter.
 - **`plugins/utopian-scholastic.chrome/`** — Theme-aware, 100% click-through Quickshell service plugin (dormant on every other theme and auto-hidden on fullscreen) adding the discovery-spectrum bar ribbon, astrolabe registration corner brackets, and focused-window open-encyclopedia crest.
 - **`hooks/20-utopian-scholastic-chrome`** — Scoped `theme-set.d` hook that injects the matching light or dark GTK3/GTK4 CSS only while either Utopian Scholastic variant is active and strips it cleanly on any other theme.
 

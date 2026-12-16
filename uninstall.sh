@@ -39,8 +39,15 @@ if [[ -x "$CONF/hooks/theme-set.d/20-utopian-scholastic-chrome" ]]; then
 fi
 rm -f "$CONF/hooks/theme-set.d/20-utopian-scholastic-chrome"
 
-say "Removing both Utopian Scholastic themes"
-rm -rf "$CONF/themes/utopian-scholastic" "$CONF/themes/utopian-scholastic-dark"
+say "Removing both Utopian Scholastic themes and standalone sound theme"
+rm -rf "$CONF/themes/utopian-scholastic" "$CONF/themes/utopian-scholastic-dark" "$CONF/sounds/utopian-scholastic"
+
+if command -v omarchy-sounds >/dev/null; then
+  current_sound=$(omarchy-sounds current 2>/dev/null | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
+  if [[ $current_sound == "utopian-scholastic" ]]; then
+    omarchy-sounds set glass >/dev/null 2>&1 || true
+  fi
+fi
 
 current_slug=$(omarchy theme current 2>/dev/null | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
 if [[ $current_slug == "utopian-scholastic" || $current_slug == "utopian-scholastic-dark" ]]; then

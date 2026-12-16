@@ -15,6 +15,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CONF="$HOME/.config/omarchy"
 THEMES="$CONF/themes"
+SOUNDS="$CONF/sounds"
 PLUGINS="$CONF/plugins"
 HOOKS="$CONF/hooks/theme-set.d"
 BACKUPS="$HOME/.local/state/omarchy-utopian-scholastic"
@@ -23,6 +24,7 @@ STAMP="$(date +%s)"
 
 DO_PLUGIN=1
 DO_GTK=1
+DO_SOUNDS=1
 DO_APPLY=1
 APPLY_VARIANT="dark"
 
@@ -39,13 +41,14 @@ Utopian Scholastic (Light & Dark) — 1990s Museum & Encyclopedia Themes for Oma
   --theme <light|dark|none>  which variant to apply after install (default: dark)
   --no-plugin                skip installing the utopian-scholastic.chrome Quickshell plugin
   --no-gtk                   skip installing the scoped GTK3/GTK4 theme-set hook
+  --no-sounds                skip installing the standalone Utopian Scholastic sound theme
   --no-apply                 install everything without switching themes immediately
   -h, --help                 show this help
 
 Default: install both themes (utopian-scholastic and utopian-scholastic-dark) with
-60 curated wallpapers, the scoped GTK3/GTK4 hook, the click-through Eyewitness bar
-frieze & astrolabe window-frame Quickshell service plugin, and apply
-"Utopian Scholastic Dark".
+60 curated wallpapers, the 19-event Utopian Scholastic system sound theme, the scoped
+GTK3/GTK4 hook, the click-through Eyewitness bar frieze & astrolabe window-frame
+Quickshell service plugin, and apply "Utopian Scholastic Dark".
 EOF
 }
 
@@ -63,6 +66,7 @@ while [[ $# -gt 0 ]]; do
       ;;
     --no-plugin) DO_PLUGIN=0 ;;
     --no-gtk)    DO_GTK=0 ;;
+    --no-sounds) DO_SOUNDS=0 ;;
     --no-apply)  DO_APPLY=0 ;;
     -h|--help)   usage; exit 0 ;;
     *)           usage; die "unknown option: $1" ;;
@@ -109,6 +113,19 @@ say "Installing Utopian Scholastic (Light & Dark) and 60 curated wallpapers"
 mkdir -p "$THEMES"
 install_theme "utopian-scholastic"
 install_theme "utopian-scholastic-dark"
+
+# ------------------------------------------------------------- sound theme --
+if (( DO_SOUNDS )) && [[ -d "$HERE/sounds/utopian-scholastic" ]]; then
+  say "Installing Utopian Scholastic system sound theme (19 events, 48 kHz Ogg Vorbis)"
+  mkdir -p "$SOUNDS"
+  dest_sounds="$SOUNDS/utopian-scholastic"
+  backup_path "$dest_sounds" "sounds-utopian-scholastic"
+  rm -rf "$dest_sounds"
+  cp -a "$HERE/sounds/utopian-scholastic" "$dest_sounds"
+  if command -v omarchy-sounds >/dev/null && (( DO_APPLY )); then
+    omarchy-sounds set utopian-scholastic >/dev/null 2>&1 || true
+  fi
+fi
 
 # ---------------------------------------------------------------- GTK hook --
 if (( DO_GTK )); then
