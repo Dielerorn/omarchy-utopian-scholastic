@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "utopian-scholastic.chrome",
+  "name": "Utopian Scholastic Eyewitness Chrome",
+  "version": "1.0.0",
+  "author": "austin",
+  "description": "Click-through DK Eyewitness discovery spectrum top bar frieze, astrolabe registration window brackets, and encyclopedia crest for the Utopian Scholastic theme.",
+  "kinds": [
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}

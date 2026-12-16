@@ -1,0 +1,57 @@
+/* Utopian Scholastic Dark — Planetarium & Midnight Indigo GTK3 theme */
+
+@define-color theme_bg_color #101622;
+@define-color theme_fg_color #f4f1e8;
+@define-color theme_base_color #0d131e;
+@define-color theme_text_color #f4f1e8;
+@define-color theme_selected_bg_color #1e375c;
+@define-color theme_selected_fg_color #fffdf8;
+@define-color insensitive_bg_color #151d2d;
+@define-color insensitive_fg_color #7c8ba3;
+@define-color borders rgba(88, 166, 247, 0.28);
+
+window,
+.background {
+  background-color: @theme_bg_color;
+  background-image: url("file://__HOME__/.config/omarchy/themes/utopian-scholastic-dark/assets/gtk_navy_linen.png");
+  color: @theme_fg_color;
+}
+
+headerbar,
+.titlebar {
+  background-color: #0b101a;
+  background-image: linear-gradient(to bottom, #141c2c, #0b101a);
+  color: #fffdf8;
+  border-bottom: 2px solid #58a6f7;
+  box-shadow: inset 0 -1px 0 rgba(236, 100, 92, 0.72);
+}
+
+headerbar .title {
+  font-family: "Cinzel", "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: #f7cf6e;
+}
+
+button,
+entry,
+popover,
+menu,
+.menu {
+  border-radius: 5px;
+}
+
+row:selected,
+treeview.view:selected {
+  background-color: #1e375c;
+  color: #fffdf8;
+  border-left: 3px solid #ec645c;
+}
+
+scrollbar slider {
+  background-color: rgba(124, 139, 163, 0.52);
+  border-radius: 3px;
+}
+
+scrollbar slider:hover {
+  background-color: rgba(88, 166, 247, 0.85);
+}

@@ -1,0 +1,159 @@
+# Utopian Scholastic Dark — Omarchy Shell Surfaces
+# Anchored on the Dorling Kindersley Eyewitness midnight-indigo blue (#101622)
+# of the top bar across every surface: bar, cards, menus, notifications, and lock.
+
+[bar]
+background       = "#101622"
+background-alpha = 0.96
+text             = "#F4F1E8"
+active           = "#EC645C"
+scale-with-font  = true
+size-horizontal  = 30
+size-vertical    = 30
+
+[hyprland]
+active-border            = "rgba(58A6F7ff) rgba(46C4D4ff) rgba(4FC284ff) rgba(E5B44Aff) 45deg"
+active-border-foreground = "rgba(58A6F7ff) rgba(46C4D4ff) 45deg"
+
+[controls]
+normal-color        = "#E5E0D3"
+normal-fill-alpha   = 0.04
+normal-border       = "#7C8BA3"
+normal-border-width = 1
+normal-border-alpha = 0.45
+
+hover-cursor-color        = "#FFFDF8"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#58A6F7"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.80
+
+focus-color        = "#FFFDF8"
+focus-fill-alpha   = 0.12
+focus-border       = "#46C4D4"
+focus-border-width = 1
+focus-border-alpha = 0.96
+
+selected-color        = "#F7CF6E"
+selected-fill-alpha   = 0.16
+selected-border       = "#EC645C"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.30
+
+[spacing]
+scale             = 1.0
+scale-with-font   = true
+control-gap       = 7
+control-padding-x = 10
+control-padding-y = 5
+control-height    = 28
+popup-row-height  = 28
+row-gap           = 6
+panel-gap         = 13
+panel-padding     = 17
+popup-padding     = 14
+
+[font]
+base-size     = 12
+caption       = 10
+body-small    = 11
+body          = 12
+subtitle      = 13
+title         = 14
+heading       = 17
+display       = 24
+display-large = 28
+
+[popups]
+background       = "#101622"
+background-alpha = 0.97
+text             = "#F4F1E8"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+
+[tooltip]
+background       = "#0B101A"
+background-alpha = 0.97
+text             = "#FFFDF8"
+border           = "rgba(46C4D4ff) rgba(E5B44Aff) 90deg"
+border-alpha     = 0.95
+border-width     = 1
+
+[notifications]
+background       = "#101622"
+background-alpha = 0.97
+text             = "#F4F1E8"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = "1 1 1 3"
+countdown        = "#46C4D4"
+
+[launcher]
+background                = "#101622"
+background-alpha          = 0.97
+text                      = "#F4F1E8"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#070B12"
+scrim-alpha               = 0.62
+selected-background       = "#1E375C"
+selected-background-alpha = 0.94
+selected-text             = "#FFFDF8"
+selected-border           = "#EC645C"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 3"
+
+[menu]
+background                = "#101622"
+background-alpha          = 0.98
+text                      = "#F4F1E8"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#070B12"
+scrim-alpha               = 0.64
+selected-background       = "#1E375C"
+selected-background-alpha = 0.94
+selected-text             = "#FFFDF8"
+selected-border           = "#EC645C"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 3"
+
+[polkit]
+background       = "#101622"
+background-alpha = 0.98
+text             = "#F4F1E8"
+text-error       = "#FF827A"
+border           = "hyprland.active-border"
+border-error     = "#EC645C"
+border-alpha     = 1.0
+border-width     = 2
+scrim            = "#070B12"
+scrim-alpha      = 0.68
+accent           = "#58A6F7"
+
+[lock]
+background       = "#101622"
+background-alpha = 0.90
+text             = "#FFFDF8"
+placeholder      = "#9BA8BC"
+text-error       = "#FF827A"
+border           = "#324461"
+border-active    = "hyprland.active-border"
+border-error     = "#EC645C"
+border-alpha     = 1.0
+border-width     = 2
+selection        = "#58A6F7"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#FFFDF8"
+selected-border         = "#E5B44A"
+selected-border-alpha   = 1.0
+unselected-border       = "#9BA8BC"
+unselected-border-alpha = 0.35

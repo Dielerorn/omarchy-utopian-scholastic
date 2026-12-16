@@ -1,0 +1,46 @@
+# Utopian Scholastic — 1990s DK Eyewitness Books, Encarta, sunlit museums,
+# antique cartography, planetariums, coral aquariums, and botanical halls.
+#
+# Inspired by Kester Spach's "UTOPIAN SCHOLASTIC 1990s Nostalgic Atmospheres".
+# Glossy gallery-ivory reference paper grounds the workspace, typeset in deep
+# obsidian-indigo ink, crowned by an iconic Dorling Kindersley dark-ink bar
+# and ringed in Encyclopedia Cobalt, Aquarium Turquoise, Rainforest Emerald,
+# Astrolabe Brass Gold, and DK Eyewitness Crimson.
+
+mode = "light"
+
+accent    = "#1656A3"   # encyclopedia cobalt
+selection = "#D3E3F2"   # airy cerulean highlight wash
+muted     = "#676C73"   # museum specimen caption slate
+
+background         = "#FAF8F2"   # glossy DK Eyewitness gallery ivory
+dark_background    = "#F0ECE0"   # sunlit museum plinth & recessed panel
+darker_background  = "#E4DEC9"   # archival folio divider & deeper ground
+lighter_background = "#F2EFE4"   # exhibit card highlight surface
+
+foreground        = "#141D29"   # deep encyclopedic obsidian-indigo ink
+dark_foreground   = "#525D6B"   # secondary index & caption ink
+light_foreground  = "#28374A"   # subheading ink
+bright_foreground = "#0A1018"   # crisp Eyewitness headline ink
+
+# 4-stop Utopian Scholastic museum spectrum: Cobalt -> Turquoise -> Emerald -> Astrolabe Gold
+hyprland_active_border   = "rgba(1656A3ff) rgba(127B8Aff) rgba(1E7A4Cff) rgba(B87A0Eff) 45deg"
+hyprland_inactive_border = "rgba(B6BEC9cc)"
+active_border_color      = "#1656A3"
+active_tab_background    = "#1656A3"
+
+red     = "#C42E28"   # DK Eyewitness sealing-wax crimson
+yellow  = "#A06608"   # astrolabe & Tutankhamun brass ochre
+orange  = "#BC4F1B"   # geological ironstone & Giza terracotta
+green   = "#1E7A4C"   # rainforest conservatory & banker's-lamp emerald
+cyan    = "#127B8A"   # aquarium glass & Egyptian faience turquoise
+blue    = "#1656A3"   # encyclopedia cobalt & orbital sky
+magenta = "#753E96"   # planetarium nebula & optical prism amethyst
+brown   = "#6D4625"   # globe mahogany & map walnut
+
+bright_red     = "#D93A32"   # bright Eyewitness scarlet
+bright_yellow  = "#B4740A"   # sunlit burnished gold
+bright_green   = "#25915B"   # sunlit rainforest canopy
+bright_cyan    = "#1790A0"   # radiant reef & skylight cerulean
+bright_blue    = "#1F6BC4"   # vivid Encarta azure
+bright_magenta = "#8C4CB3"   # luminous plasma violet

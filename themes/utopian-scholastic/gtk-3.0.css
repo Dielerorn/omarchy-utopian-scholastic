@@ -1,0 +1,57 @@
+/* Utopian Scholastic — DK Eyewitness Books & 1990s Museum GTK3 theme */
+
+@define-color theme_bg_color #faf8f2;
+@define-color theme_fg_color #141d29;
+@define-color theme_base_color #fcfbf7;
+@define-color theme_text_color #141d29;
+@define-color theme_selected_bg_color #d3e3f2;
+@define-color theme_selected_fg_color #0a1018;
+@define-color insensitive_bg_color #f0ece0;
+@define-color insensitive_fg_color #676c73;
+@define-color borders rgba(20, 29, 41, 0.18);
+
+window,
+.background {
+  background-color: @theme_bg_color;
+  background-image: url("file://__HOME__/.config/omarchy/themes/utopian-scholastic/assets/gtk_ivory_paper.png");
+  color: @theme_fg_color;
+}
+
+headerbar,
+.titlebar {
+  background-color: #101622;
+  background-image: linear-gradient(to bottom, #161f30, #101622);
+  color: #faf8f2;
+  border-bottom: 2px solid #1656a3;
+  box-shadow: inset 0 -1px 0 rgba(196, 46, 40, 0.78);
+}
+
+headerbar .title {
+  font-family: "Cinzel", "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: #faf8f2;
+}
+
+button,
+entry,
+popover,
+menu,
+.menu {
+  border-radius: 5px;
+}
+
+row:selected,
+treeview.view:selected {
+  background-color: #d3e3f2;
+  color: #0a1018;
+  border-left: 3px solid #c42e28;
+}
+
+scrollbar slider {
+  background-color: rgba(82, 93, 107, 0.45);
+  border-radius: 3px;
+}
+
+scrollbar slider:hover {
+  background-color: rgba(22, 86, 163, 0.78);
+}

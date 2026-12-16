@@ -1,0 +1,150 @@
+/* Utopian Scholastic — DK Eyewitness Books & 1990s Museum GTK4 / libadwaita theme */
+
+@define-color window_bg_color #faf8f2;
+@define-color window_fg_color #141d29;
+@define-color view_bg_color #fcfbf7;
+@define-color view_fg_color #141d29;
+@define-color headerbar_bg_color #101622;
+@define-color headerbar_fg_color #faf8f2;
+@define-color sidebar_bg_color #f0ece0;
+@define-color sidebar_fg_color #141d29;
+@define-color secondary_sidebar_bg_color #f4f1e6;
+@define-color card_bg_color #fffdf9;
+@define-color card_fg_color #141d29;
+@define-color popover_bg_color #faf8f2;
+@define-color popover_fg_color #141d29;
+@define-color dialog_bg_color #faf8f2;
+@define-color dialog_fg_color #141d29;
+@define-color accent_bg_color #1656a3;
+@define-color accent_fg_color #faf8f2;
+@define-color accent_color #1656a3;
+@define-color destructive_bg_color #c42e28;
+@define-color destructive_fg_color #faf8f2;
+@define-color borders rgba(20, 29, 41, 0.16);
+
+window.background,
+window.background > contents {
+  background-color: @window_bg_color;
+  background-image: url("file://__HOME__/.config/omarchy/themes/utopian-scholastic/assets/gtk_ivory_paper.png");
+  background-repeat: repeat;
+  color: @window_fg_color;
+}
+
+/* Iconic Dorling Kindersley Eyewitness obsidian-ink header banner */
+headerbar {
+  background-color: #101622;
+  background-image: linear-gradient(to bottom, #161f30, #101622);
+  color: #faf8f2;
+  border-bottom: 2px solid #1656a3;
+  box-shadow: inset 0 -1px 0 rgba(196, 46, 40, 0.78), 0 2px 8px rgba(16, 22, 34, 0.18);
+}
+
+headerbar .title,
+headerbar windowtitle label.title {
+  font-family: "Cinzel", "Cormorant Garamond", serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #faf8f2;
+}
+
+headerbar button {
+  background-color: rgba(250, 248, 242, 0.08);
+  border: 1px solid rgba(250, 248, 242, 0.18);
+  color: #faf8f2;
+}
+
+headerbar button:hover {
+  background-color: rgba(22, 86, 163, 0.55);
+  border-color: rgba(212, 150, 34, 0.85);
+  color: #ffffff;
+}
+
+headerbar button,
+button,
+entry,
+searchentry,
+popover > contents,
+.card {
+  border-radius: 5px;
+}
+
+button {
+  background-color: #f4f1e6;
+  border: 1px solid rgba(20, 29, 41, 0.18);
+  color: #141d29;
+}
+
+button:hover {
+  background-color: #d3e3f2;
+  border-color: #1656a3;
+  color: #0a1018;
+}
+
+button.suggested-action {
+  background-image: linear-gradient(to bottom, #1f6bc4, #1656a3);
+  border: 1px solid #0e3d78;
+  color: #faf8f2;
+}
+
+entry,
+searchentry {
+  background-color: #fffdf9;
+  border: 1px solid rgba(20, 29, 41, 0.22);
+  color: #141d29;
+}
+
+entry:focus-within,
+searchentry:focus-within {
+  border-color: #1656a3;
+  box-shadow: 0 0 0 1px rgba(22, 86, 163, 0.35);
+}
+
+navigation-sidebar,
+.navigation-sidebar {
+  background-color: #f0ece0;
+  background-image: url("file://__HOME__/.config/omarchy/themes/utopian-scholastic/assets/gtk_ivory_paper.png");
+  border-right: 1px solid rgba(20, 29, 41, 0.14);
+}
+
+navigation-sidebar row,
+.navigation-sidebar row {
+  border-radius: 4px;
+  margin: 2px 6px;
+}
+
+navigation-sidebar row:selected,
+.navigation-sidebar row:selected {
+  background-color: #d3e3f2;
+  color: #0a1018;
+  box-shadow: inset 3px 0 #c42e28;
+}
+
+gridview child:selected,
+columnview row:selected,
+listview row:selected {
+  background-color: #d3e3f2;
+  color: #0a1018;
+  outline: 1px solid rgba(22, 86, 163, 0.65);
+  outline-offset: -1px;
+}
+
+popover > contents {
+  background-color: #faf8f2;
+  border: 1px solid rgba(22, 86, 163, 0.45);
+  box-shadow: 0 8px 24px rgba(16, 22, 34, 0.22);
+}
+
+separator {
+  background-color: rgba(20, 29, 41, 0.14);
+  min-width: 1px;
+  min-height: 1px;
+}
+
+scrollbar slider {
+  background-color: rgba(82, 93, 107, 0.42);
+  border-radius: 3px;
+}
+
+scrollbar slider:hover {
+  background-color: rgba(22, 86, 163, 0.78);
+}

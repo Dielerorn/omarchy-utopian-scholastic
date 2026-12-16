@@ -1,0 +1,162 @@
+# Utopian Scholastic — Omarchy Shell Surfaces
+# Iconic Dorling Kindersley Eyewitness obsidian header bar crowning glossy
+# gallery-ivory exhibit cards, museum placards, and planetary overlays.
+
+[bar]
+background       = "#101622"
+background-alpha = 0.96
+text             = "#FAF8F2"
+active           = "#E54840"
+scale-with-font  = true
+size-horizontal  = 30
+size-vertical    = 30
+
+[hyprland]
+active-border            = "rgba(1656A3ff) rgba(127B8Aff) rgba(1E7A4Cff) rgba(B87A0Eff) 45deg"
+active-border-foreground = "rgba(1656A3ff) rgba(127B8Aff) 45deg"
+
+[controls]
+normal-color        = "#141D29"
+normal-fill-alpha   = 0.04
+normal-border       = "#676C73"
+normal-border-width = 1
+normal-border-alpha = 0.42
+
+hover-cursor-color        = "#1656A3"
+hover-cursor-fill-alpha   = 0.09
+hover-cursor-border       = "#1656A3"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+
+focus-color        = "#1656A3"
+focus-fill-alpha   = 0.10
+focus-border       = "#127B8A"
+focus-border-width = 1
+focus-border-alpha = 0.95
+
+selected-color        = "#1656A3"
+selected-fill-alpha   = 0.16
+selected-border       = "#C42E28"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.30
+
+[spacing]
+scale             = 1.0
+scale-with-font   = true
+control-gap       = 7
+control-padding-x = 10
+control-padding-y = 5
+control-height    = 28
+popup-row-height  = 28
+row-gap           = 6
+panel-gap         = 13
+panel-padding     = 17
+popup-padding     = 14
+
+[font]
+base-size     = 12
+caption       = 10
+body-small    = 11
+body          = 12
+subtitle      = 13
+title         = 14
+heading       = 17
+display       = 24
+display-large = 28
+
+[popups]
+background       = "#FAF8F2"
+background-alpha = 0.98
+text             = "#141D29"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+
+[tooltip]
+# High-contrast obsidian museum specimen placard
+background       = "#101622"
+background-alpha = 0.97
+text             = "#FAF8F2"
+border           = "rgba(1790A0ff) rgba(D49622ff) 90deg"
+border-alpha     = 0.95
+border-width     = 1
+
+[notifications]
+# Glossy DK Eyewitness fact-box notification card with 3px left spectrum accent
+background       = "#FAF8F2"
+background-alpha = 0.98
+text             = "#141D29"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = "1 1 1 3"
+countdown        = "#127B8A"
+
+[launcher]
+background                = "#FAF8F2"
+background-alpha          = 0.97
+text                      = "#141D29"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#0B1018"
+scrim-alpha               = 0.45
+selected-background       = "#D3E3F2"
+selected-background-alpha = 0.92
+selected-text             = "#0A1018"
+selected-border           = "#C42E28"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 3"
+
+[menu]
+background                = "#FAF8F2"
+background-alpha          = 0.98
+text                      = "#141D29"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#0B1018"
+scrim-alpha               = 0.48
+selected-background       = "#D3E3F2"
+selected-background-alpha = 0.92
+selected-text             = "#0A1018"
+selected-border           = "#C42E28"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 3"
+
+[polkit]
+background       = "#FAF8F2"
+background-alpha = 0.98
+text             = "#141D29"
+text-error       = "#C42E28"
+border           = "hyprland.active-border"
+border-error     = "#C42E28"
+border-alpha     = 1.0
+border-width     = 2
+scrim            = "#0B1018"
+scrim-alpha      = 0.55
+accent           = "#1656A3"
+
+[lock]
+# Planetarium obsidian lock card with illuminated brass-to-cobalt active rim
+background       = "#101622"
+background-alpha = 0.90
+text             = "#FAF8F2"
+placeholder      = "#9AA7B8"
+text-error       = "#E5534B"
+border           = "#525D6B"
+border-active    = "hyprland.active-border"
+border-error     = "#D93A32"
+border-alpha     = 1.0
+border-width     = 2
+selection        = "#1F6BC4"
+selection-alpha  = 0.48
+
+[image-picker]
+text                    = "#FAF8F2"
+selected-border         = "#D49622"
+selected-border-alpha   = 1.0
+unselected-border       = "#FAF8F2"
+unselected-border-alpha = 0.35

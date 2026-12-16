@@ -1,0 +1,52 @@
+#!/bin/bash
+# Utopian Scholastic theme-set hook — applies or cleanly removes marked
+# DK Eyewitness GTK3/4 CSS blocks so Utopian Scholastic styling never bleeds
+# into other Omarchy themes.
+set -euo pipefail
+
+THEME_NAME="${1:-}"
+BEGIN_MARK="/* >>> utopian-scholastic >>> */"
+END_MARK="/* <<< utopian-scholastic <<< */"
+
+strip_block() {
+  local target="$1"
+  [[ -f $target ]] || return 0
+  python3 - "$target" "$BEGIN_MARK" "$END_MARK" <<'PY'
+import sys, re
+path, begin, end = sys.argv[1], sys.argv[2], sys.argv[3]
+with open(path, "r", encoding="utf-8", errors="replace") as f:
+    text = f.read()
+pattern = re.compile(r"\n?" + re.escape(begin) + r".*?" + re.escape(end) + r"\n?", re.S)
+cleaned = pattern.sub("\n", text).strip("\n")
+if cleaned:
+    cleaned += "\n"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(cleaned)
+PY
+}
+
+apply_block() {
+  local target="$1" import_css="$2"
+  mkdir -p "$(dirname "$target")"
+  [[ -f $target ]] || : >"$target"
+  strip_block "$target"
+  {
+    printf '%s\n' "$BEGIN_MARK"
+    printf '@import url("file://%s");\n' "$import_css"
+    printf '%s\n' "$END_MARK"
+  } >>"$target"
+}
+
+GTK4_FILE="$HOME/.config/gtk-4.0/gtk.css"
+GTK3_FILE="$HOME/.config/gtk-3.0/gtk.css"
+SLUG="${THEME_NAME,,}"
+SLUG="${SLUG// /-}"
+
+if [[ $SLUG == "utopian-scholastic" || $SLUG == "utopian-scholastic-dark" ]]; then
+  THEME_DIR="$HOME/.config/omarchy/themes/$SLUG"
+  [[ -f $THEME_DIR/gtk-4.0.css ]] && apply_block "$GTK4_FILE" "$THEME_DIR/gtk-4.0.css"
+  [[ -f $THEME_DIR/gtk-3.0.css ]] && apply_block "$GTK3_FILE" "$THEME_DIR/gtk-3.0.css"
+else
+  strip_block "$GTK4_FILE"
+  strip_block "$GTK3_FILE"
+fi

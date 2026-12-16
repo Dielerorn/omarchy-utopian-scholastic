@@ -1,0 +1,71 @@
+# Utopian Scholastic Dark — Planetarium Telemetry & Observatory Theme for btop
+
+theme[main_bg]="#101622"
+theme[main_fg]="#F4F1E8"
+theme[title]="#FFFDF8"
+theme[hi_fg]="#F7CF6E"
+
+theme[selected_bg]="#1E375C"
+theme[selected_fg]="#84C0FF"
+theme[inactive_fg]="#7C8BA3"
+theme[graph_text]="#E5E0D3"
+theme[meter_bg]="#192336"
+theme[proc_misc]="#9BA8BC"
+
+# Box outlines in the four luminous museum pillars
+theme[cpu_box]="#58A6F7"
+theme[mem_box]="#4FC284"
+theme[net_box]="#EC645C"
+theme[proc_box]="#E5B44A"
+theme[div_line]="#2A3852"
+
+# Thermal graph: Emerald -> Astrolabe Brass -> Eyewitness Crimson
+theme[temp_start]="#4FC284"
+theme[temp_mid]="#E5B44A"
+theme[temp_end]="#EC645C"
+
+# CPU graph: Aquarium Turquoise -> Encarta Cerulean -> Nebula Amethyst
+theme[cpu_start]="#46C4D4"
+theme[cpu_mid]="#58A6F7"
+theme[cpu_end]="#BC84E0"
+
+# Memory meters
+theme[free_start]="#BC84E0"
+theme[free_mid]="#58A6F7"
+theme[free_end]="#46C4D4"
+
+theme[cached_start]="#58A6F7"
+theme[cached_mid]="#46C4D4"
+theme[cached_end]="#4FC284"
+
+theme[available_start]="#E5B44A"
+theme[available_mid]="#E88B4B"
+theme[available_end]="#EC645C"
+
+theme[used_start]="#4FC284"
+theme[used_mid]="#46C4D4"
+theme[used_end]="#58A6F7"
+
+# Network graphs
+theme[download_start]="#E5B44A"
+theme[download_mid]="#E88B4B"
+theme[download_end]="#EC645C"
+
+theme[upload_start]="#4FC284"
+theme[upload_mid]="#46C4D4"
+theme[upload_end]="#58A6F7"
+
+# Process load gradient
+theme[process_start]="#46C4D4"
+theme[process_mid]="#58A6F7"
+theme[process_end]="#BC84E0"
+
+# Midnight-indigo to warm gallery-ivory spectrum
+theme[gradient_color_0]="#101622"
+theme[gradient_color_1]="#192336"
+theme[gradient_color_2]="#1E375C"
+theme[gradient_color_3]="#7C8BA3"
+theme[gradient_color_4]="#9BA8BC"
+theme[gradient_color_5]="#E5E0D3"
+theme[gradient_color_6]="#F4F1E8"
+theme[gradient_color_7]="#FFFDF8"

@@ -1,0 +1,71 @@
+# Utopian Scholastic — Museum Instrumentation & Atlas Theme for btop
+
+theme[main_bg]="#FAF8F2"
+theme[main_fg]="#141D29"
+theme[title]="#0A1018"
+theme[hi_fg]="#C42E28"
+
+theme[selected_bg]="#D3E3F2"
+theme[selected_fg]="#1656A3"
+theme[inactive_fg]="#676C73"
+theme[graph_text]="#28374A"
+theme[meter_bg]="#E4DEC9"
+theme[proc_misc]="#525D6B"
+
+# Box outlines in the four museum pillars: Cobalt, Emerald, Crimson, Astrolabe Gold
+theme[cpu_box]="#1656A3"
+theme[mem_box]="#1E7A4C"
+theme[net_box]="#C42E28"
+theme[proc_box]="#A06608"
+theme[div_line]="#C7C1B2"
+
+# Thermal graph: Botanical Emerald -> Astrolabe Gold -> Eyewitness Crimson
+theme[temp_start]="#1E7A4C"
+theme[temp_mid]="#B4740A"
+theme[temp_end]="#C42E28"
+
+# CPU graph: Aquarium Turquoise -> Encyclopedia Cobalt -> Planetarium Amethyst
+theme[cpu_start]="#1790A0"
+theme[cpu_mid]="#1656A3"
+theme[cpu_end]="#753E96"
+
+# Memory meters
+theme[free_start]="#753E96"
+theme[free_mid]="#1656A3"
+theme[free_end]="#127B8A"
+
+theme[cached_start]="#1656A3"
+theme[cached_mid]="#1790A0"
+theme[cached_end]="#1E7A4C"
+
+theme[available_start]="#B4740A"
+theme[available_mid]="#BC4F1B"
+theme[available_end]="#C42E28"
+
+theme[used_start]="#1E7A4C"
+theme[used_mid]="#127B8A"
+theme[used_end]="#1656A3"
+
+# Network graphs
+theme[download_start]="#B4740A"
+theme[download_mid]="#BC4F1B"
+theme[download_end]="#C42E28"
+
+theme[upload_start]="#1E7A4C"
+theme[upload_mid]="#1790A0"
+theme[upload_end]="#1656A3"
+
+# Process load gradient
+theme[process_start]="#1790A0"
+theme[process_mid]="#1656A3"
+theme[process_end]="#753E96"
+
+# Paper-to-ink spectrum
+theme[gradient_color_0]="#FAF8F2"
+theme[gradient_color_1]="#F0ECE0"
+theme[gradient_color_2]="#D3E3F2"
+theme[gradient_color_3]="#9AA7B8"
+theme[gradient_color_4]="#676C73"
+theme[gradient_color_5]="#525D6B"
+theme[gradient_color_6]="#28374A"
+theme[gradient_color_7]="#141D29"

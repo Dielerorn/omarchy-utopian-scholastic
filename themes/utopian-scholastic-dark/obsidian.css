@@ -1,0 +1,103 @@
+/* Utopian Scholastic Dark — Planetarium & Midnight Encyclopedia theme for Obsidian */
+
+.theme-dark,
+.theme-light {
+  --background-primary: #101622;
+  --background-primary-alt: #151d2d;
+  --background-secondary: #0b101a;
+  --background-secondary-alt: #192336;
+  --background-modifier-border: #26334a;
+  --background-modifier-border-hover: #58a6f7;
+  --background-modifier-hover: #192336;
+  --background-modifier-active-hover: #1e375c;
+  --background-modifier-form-field: #0b101a;
+  --background-modifier-form-field-highlighted: #192336;
+  --background-modifier-success: #4fc284;
+  --background-modifier-error: #ec645c;
+  --background-modifier-error-hover: #ff827a;
+  --background-modifier-cover: rgba(7, 11, 18, 0.80);
+
+  --text-normal: #f4f1e8;
+  --text-muted: #9ba8bc;
+  --text-faint: #7c8ba3;
+  --text-on-accent: #0b101a;
+  --text-selection: rgba(88, 166, 247, 0.28);
+  --text-accent: #58a6f7;
+  --text-accent-hover: #84c0ff;
+  --text-error: #ff827a;
+  --text-success: #72db9e;
+
+  /* Luminous planetarium editorial heading spectrum */
+  --text-title-h1: #f7cf6e;
+  --text-title-h2: #84c0ff;
+  --text-title-h3: #6edceb;
+  --text-title-h4: #72db9e;
+  --text-title-h5: #ff827a;
+  --text-title-h6: #d3a4f5;
+
+  --text-link: #84c0ff;
+  --code-normal: #6edceb;
+
+  --interactive-normal: #192336;
+  --interactive-hover: #21304a;
+  --interactive-accent: #58a6f7;
+  --interactive-accent-hover: #84c0ff;
+  --interactive-accent-hsl: 211, 91%, 66%;
+
+  --titlebar-background: #0b101a;
+  --titlebar-background-focused: #101622;
+  --titlebar-text-color: #f4f1e8;
+  --titlebar-text-color-focused: #fffdf8;
+  --tab-container-background: #0b101a;
+  --tab-outline-color: #26334a;
+  --icon-color: #9ba8bc;
+  --icon-color-hover: #84c0ff;
+  --icon-color-active: #f7cf6e;
+
+  --font-interface-theme: "Cinzel", "Cormorant Garamond", "Liberation Serif", serif;
+  --font-text-theme: "Cormorant Garamond", "Liberation Serif", Georgia, serif;
+  --font-monospace-theme: "IosevkaTermSlab Nerd Font Mono", "JetBrainsMono Nerd Font", monospace;
+}
+
+.markdown-preview-view h1,
+.cm-header-1 {
+  font-family: "Cinzel", "Cormorant Garamond", serif;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #58a6f7;
+  padding-bottom: 0.18em;
+}
+
+.markdown-preview-view h2,
+.cm-header-2 {
+  font-family: "Cinzel", "Cormorant Garamond", serif;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid rgba(229, 180, 74, 0.36);
+  padding-bottom: 0.12em;
+}
+
+.workspace,
+.workspace-tabs,
+.workspace-leaf-content {
+  background-color: var(--background-primary);
+  background-image: url("file://__HOME__/.config/omarchy/themes/utopian-scholastic-dark/assets/gtk_navy_linen.png");
+}
+
+.workspace-ribbon,
+.workspace-sidedock-vault-profile,
+.workspace-split.mod-left-split {
+  background-color: #0b101a;
+  border-color: #26334a;
+}
+
+.markdown-preview-view blockquote,
+.cm-s-obsidian .HyperMD-quote {
+  border-left: 3px solid #58a6f7;
+  background-color: rgba(30, 55, 92, 0.42);
+  padding: 0.45em 0.9em;
+}
+
+.markdown-preview-view hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #58a6f7, #46c4d4, #4fc284, #e5b44a, #ec645c);
+}
