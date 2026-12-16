@@ -22,18 +22,21 @@ aquarium turquoise, rainforest emerald, astrolabe brass, and nebula amethyst.
 
 ![Utopian Scholastic Dark](themes/utopian-scholastic-dark/preview.png)
 
-## 43 Curated Chapter Wallpapers
+## 60 Curated Chapter & Space Wallpapers
 
-Both themes include **43 human-created photographs and archival museum plates**
-(≥1920×1080, up to 4K & 3440×1440 ultrawide) spanning libraries, antique globes
-and Blaeu cartography, dinosaur halls, the Louvre pyramid, tropical coral reefs
-and jellyfish aquariums, Giza & Abu Simbel, Machu Picchu, Tikal, Petra, the
-Parthenon, Naica's giant crystal cave, rainforest waterfalls, red-eyed tree
-frogs, macaws, Kilimanjaro safari, Apollo 11, Space Shuttle *Endeavour*, NASA
-Cassini Saturn & Juno Jupiter, Mars Curiosity, observatory domes, and the JWST
-Carina Nebula.
+Both themes include **60 human-created photographs and archival museum plates**
+(≥1920×1080, up to 4K, 8K & 3440×1440 ultrawide) spanning libraries, antique
+globes and Blaeu cartography, dinosaur halls, the Louvre pyramid, tropical
+coral reefs and jellyfish aquariums, Giza & Abu Simbel, Machu Picchu, Tikal,
+Petra, the Parthenon, Naica's giant crystal cave, rainforest waterfalls,
+red-eyed tree frogs, macaws, Kilimanjaro safari, and **26 space & planetarium
+plates** (Apollo 8 Earthrise, Apollo 11, Space Shuttle *Endeavour*, ISS
+spacewalks, rocket liftoffs, Voyager 2 & Neptune, New Horizons Pluto, Cassini
+Saturn, Juno Jupiter, Mars Curiosity, Hubble Pillars of Creation, Orion &
+Horsehead Nebulae, Whirlpool Galaxy, JWST Carina Nebula, total solar eclipses,
+twin-tail comets, and ALMA/Mauna Kea observatories).
 
-![43 Curated Wallpapers](docs/wallpapers-showcase.jpg)
+![60 Curated Wallpapers](docs/wallpapers-showcase.jpg)
 
 ## Install
 
@@ -51,7 +54,7 @@ to start in light mode, or `--no-apply` to skip switching). Existing configs are
 backed up to `~/.local/state/omarchy-utopian-scholastic/`. Nothing under
 `/usr/share/omarchy` is ever modified.
 
-Switch variants and cycle through all 43 wallpapers anytime:
+Switch variants and cycle through all 60 wallpapers anytime:
 
 ```bash
 omarchy theme set "Utopian Scholastic"

@@ -17,7 +17,7 @@ Encarta-era encyclopedic theme for Omarchy, directly inspired by Kester Spach's
 
 ## Chapter Wallpapers (`backgrounds/`)
 
-43 curated, human-created photographs and archival museum plates mapping to
+60 curated, human-created photographs and archival museum plates mapping to
 the video's nostalgic chapters (shared with **Utopian Scholastic Dark**):
 
 1. `01-central-library-rotunda.jpg` — *Central Library* (BnF Salle Ovale sunlit skylight rotunda, 4K)
@@ -63,6 +63,23 @@ the video's nostalgic chapters (shared with **Utopian Scholastic Dark**):
 41. `41-juno-jupiter-storms.jpg` — *Solar System Tour / Planetarium* (NASA Juno full-disk Jupiter cloud bands, 4K)
 42. `42-mars-curiosity-twilight.jpg` — *Solar System Tour / Universe Explorers* (NASA Curiosity rover overlooking Gale Crater)
 43. `43-webb-carina-nebula.jpg` — *Planetarium / Deep Space* (JWST Carina Nebula cosmic cliffs, 3440×1440)
+44. `44-hubble-pillars-of-creation.jpg` — *Planetarium / Universe Explorers* (Hubble Eagle Nebula Pillars of Creation)
+45. `45-apollo-earthrise.jpg` — *Space & Aviation Museum* (Apollo 8 Earthrise over the lunar horizon, 4K)
+46. `46-astronaut-eva-earth.jpg` — *Space & Aviation Museum* (NASA ISS spacewalk above turquoise coastlines)
+47. `47-voyager-ice-giant.jpg` — *Solar System Tour* (Voyager 2 passing a pale cerulean ice giant, 4K)
+48. `48-neptune-and-triton.jpg` — *Solar System Tour* (Voyager 2 portrait of Neptune and Triton)
+49. `49-new-horizons-pluto.jpg` — *Solar System Tour* (NASA New Horizons enhanced-color Pluto, 8K)
+50. `50-alma-milky-way-arch.jpg` — *Planetarium / Observatory* (ALMA radio telescopes under the Milky Way arch)
+51. `51-mauna-kea-observatory.jpg` — *Planetarium / Observatory* (Snow-dusted observatory domes beneath the galactic core)
+52. `52-rocket-liftoff-plume.jpg` — *Space & Aviation Museum* (Sunlit rocket liftoff into crisp cerulean sky)
+53. `53-total-solar-eclipse.jpg` — *Planetarium / Astronomy* (Total solar eclipse pearlescent corona)
+54. `54-eclipse-horizon-arc.jpg` — *Planetarium / Astronomy* (Total solar eclipse time-lapse arc over twilight ridge, 4K)
+55. `55-twin-tail-comet.jpg` — *Universe Explorers* (Golden-dust and cerulean-ion twin-tail comet, 4K)
+56. `56-whirlpool-galaxy-m51.jpg` — *Universe Explorers* (Hubble portrait of the Whirlpool Galaxy M51)
+57. `57-spiral-galaxy-core.jpg` — *Universe Explorers* (Hubble grand-design spiral galaxy core)
+58. `58-orion-nebula-azure.jpg` — *Planetarium / Deep Space* (Orion Nebula glowing in azure-turquoise and magenta, 4K)
+59. `59-orion-nebula-tapestry.jpg` — *Planetarium / Deep Space* (Hubble Orion Nebula golden-emerald tapestry, 4K)
+60. `60-horsehead-flame-nebula.jpg` — *Planetarium / Deep Space* (Horsehead and Flame Nebulae in Orion)
 
 ## Custom Surfaces & Chrome
 

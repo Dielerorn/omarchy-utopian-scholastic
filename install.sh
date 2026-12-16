@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Utopian Scholastic (Light & Dark) for Omarchy — installer.
 #
-#   ./install.sh                  install both themes (43 wallpapers), GTK hook,
+#   ./install.sh                  install both themes (60 wallpapers), GTK hook,
 #                                 Eyewitness Quickshell chrome plugin, and apply Dark
 #   ./install.sh --theme light    install everything and apply the Light variant
 #   ./install.sh --help           all options
@@ -43,7 +43,7 @@ Utopian Scholastic (Light & Dark) — 1990s Museum & Encyclopedia Themes for Oma
   -h, --help                 show this help
 
 Default: install both themes (utopian-scholastic and utopian-scholastic-dark) with
-43 curated wallpapers, the scoped GTK3/GTK4 hook, the click-through Eyewitness bar
+60 curated wallpapers, the scoped GTK3/GTK4 hook, the click-through Eyewitness bar
 frieze & astrolabe window-frame Quickshell service plugin, and apply
 "Utopian Scholastic Dark".
 EOF
@@ -105,7 +105,7 @@ install_theme() {
 }
 
 # ------------------------------------------------------------------ themes --
-say "Installing Utopian Scholastic (Light & Dark) and 43 curated wallpapers"
+say "Installing Utopian Scholastic (Light & Dark) and 60 curated wallpapers"
 mkdir -p "$THEMES"
 install_theme "utopian-scholastic"
 install_theme "utopian-scholastic-dark"

@@ -7,11 +7,11 @@ turquoise, rainforest emerald, astrolabe brass, and backlit crimson accents.
 
 ## What's Inside
 
-- **43 Curated Chapter Wallpapers (`backgrounds/`)** — All 43 human-created
+- **60 Curated Chapter & Space Wallpapers (`backgrounds/`)** — All 60 human-created
   photographs and archival museum plates inspired by Kester Spach's *UTOPIAN
-  SCHOLASTIC 1990s Nostalgic Atmospheres*, led by nocturnal planetarium,
-  space-station, deep-field galaxy, glowing jellyfish aquarium, JWST Carina
-  Nebula, Jupiter, illuminated Parthenon, and observatory dome scenes.
+  SCHOLASTIC 1990s Nostalgic Atmospheres*, featuring 26 space, planetarium,
+  solar system, nebula, galaxy, and observatory scenes alongside sunlit
+  libraries, antique cartography, coral aquariums, rainforests, and ancient wonders.
 - **Planetarium Star-Chart Terminal (`kitty.conf`)** — `#101622` midnight-indigo
   canvas overlaid with a whisper-subtle celestial coordinate grid, pinpoint
   constellations, and an orbital astrolabe compass rose (`assets/terminal_planetarium_grid.png`).
